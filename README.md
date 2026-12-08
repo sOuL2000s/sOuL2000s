@@ -30,90 +30,46 @@ Connect with me across the web to see my work, discuss new ideas, or just say he
 ---
 
 ### ✨ Featured Projects:
-Here are some of my proudest creations that demonstrate my skills and passion for technology. Dive in and explore!
+Here are some of my proudest creations that demonstrate my skills and passion for technology. These cards are responsive and will adapt to your screen size!
 
-<table width="100%">
-  <tr align="center">
-    <td width="33%">
-      <h4>OMNI-AGENT-ADVANCED</h4>
-      <a href="https://github.com/sOuL2000s/OMNI-AGENT-ADVANCED.git" target="_blank">
-        <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white">
-      </a>
-    </td>
-    <td width="33%">
-      <h4>YouTube Custom Player Couchside</h4>
-      <a href="https://github.com/sOuL2000s/YouTube_Custom_Player_Couchside_WatchTogether.git" target="_blank">
-        <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white">
-      </a>
-    </td>
-    <td width="33%">
-      <h4>RawCore.AI</h4>
-      <a href="https://github.com/sOuL2000s/RawCore.AI.git" target="_blank">
-        <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white">
-      </a>
-    </td>
-  </tr>
-  <tr align="center">
-    <td width="33%">
-      <h4>sOuLViSiON</h4>
-      <a href="https://github.com/sOuL2000s/sOuLViSiON.git" target="_blank">
-        <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white">
-      </a>
-    </td>
-    <td width="33%">
-      <h4>Omni-Agent-MyHarnessMyAI</h4>
-      <a href="https://github.com/sOuL2000s/Omni-Agent-MyHarnessMyAI.git" target="_blank">
-        <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white">
-      </a>
-    </td>
-    <td width="33%">
-      <h4>SMALL-AI-v2</h4>
-      <a href="https://github.com/sOuL2000s/SMALL-AI-v2.git" target="_blank">
-        <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white">
-      </a>
-    </td>
-  </tr>
-  <tr align="center">
-    <td width="33%">
-      <h4>sOuLTEXTit-AI-CANVAS</h4>
-      <a href="https://github.com/sOuL2000s/sOuLTEXTit-AI-CANVAS-.git" target="_blank">
-        <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white">
-      </a>
-    </td>
-    <td width="33%">
-      <h4>The Wiki Game</h4>
-      <a href="https://github.com/sOuL2000s/The-Wiki-Game.git" target="_blank">
-        <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white">
-      </a>
-    </td>
-    <td width="33%">
-      <h4>Creative Recording Studio</h4>
-      <a href="https://github.com/sOuL2000s/Creative-Recording-Studio.git" target="_blank">
-        <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white">
-      </a>
-    </td>
-  </tr>
-  <tr align="center">
-    <td width="33%">
-      <h4>DeepPitch Football Manager</h4>
-      <a href="https://github.com/sOuL2000s/DeepPitch-Football_Tournament_Manager.git" target="_blank">
-        <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white">
-      </a>
-    </td>
-    <td width="33%">
-      <h4>My Portfolio Website Streamlit</h4>
-      <a href="https://github.com/sOuL2000s/My-Portfolio-Website-Streamlit.git" target="_blank">
-        <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white">
-      </a>
-    </td>
-    <td width="33%">
-      <h4>The Great Dictator TTS</h4>
-      <a href="https://github.com/sOuL2000s/The-Great-Dictator-TTS-ClientSIDE-.git" target="_blank">
-        <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white">
-      </a>
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <a href="https://github.com/sOuL2000s/OMNI-AGENT-ADVANCED">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=sOuL2000s&repo=OMNI-AGENT-ADVANCED&theme=radical" />
+  </a>
+  <a href="https://github.com/sOuL2000s/YouTube_Custom_Player_Couchside_WatchTogether">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=sOuL2000s&repo=YouTube_Custom_Player_Couchside_WatchTogether&theme=radical" />
+  </a>
+  <a href="https://github.com/sOuL2000s/RawCore.AI">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=sOuL2000s&repo=RawCore.AI&theme=radical" />
+  </a>
+  <a href="https://github.com/sOuL2000s/sOuLViSiON">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=sOuL2000s&repo=sOuLViSiON&theme=radical" />
+  </a>
+  <a href="https://github.com/sOuL2000s/Omni-Agent-MyHarnessMyAI">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=sOuL2000s&repo=Omni-Agent-MyHarnessMyAI&theme=radical" />
+  </a>
+  <a href="https://github.com/sOuL2000s/SMALL-AI-v2">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=sOuL2000s&repo=SMALL-AI-v2&theme=radical" />
+  </a>
+  <a href="https://github.com/sOuL2000s/sOuLTEXTit-AI-CANVAS-">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=sOuL2000s&repo=sOuLTEXTit-AI-CANVAS-&theme=radical" />
+  </a>
+  <a href="https://github.com/sOuL2000s/The-Wiki-Game">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=sOuL2000s&repo=The-Wiki-Game&theme=radical" />
+  </a>
+  <a href="https://github.com/sOuL2000s/Creative-Recording-Studio">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=sOuL2000s&repo=Creative-Recording-Studio&theme=radical" />
+  </a>
+  <a href="https://github.com/sOuL2000s/DeepPitch-Football_Tournament_Manager">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=sOuL2000s&repo=DeepPitch-Football_Tournament_Manager&theme=radical" />
+  </a>
+  <a href="https://github.com/sOuL2000s/My-Portfolio-Website-Streamlit">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=sOuL2000s&repo=My-Portfolio-Website-Streamlit&theme=radical" />
+  </a>
+  <a href="https://github.com/sOuL2000s/The-Great-Dictator-TTS-ClientSIDE-">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=sOuL2000s&repo=The-Great-Dictator-TTS-ClientSIDE-&theme=radical" />
+  </a>
+</p>
 
 **👉 [View All My Projects on my Portfolio Website](https://souparna-paul-portfolio.netlify.app/projects.html)**
 
