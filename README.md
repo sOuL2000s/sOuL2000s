@@ -30,46 +30,90 @@ Connect with me across the web to see my work, discuss new ideas, or just say he
 ---
 
 ### ✨ Featured Projects:
-Here are some of my proudest creations that demonstrate my skills and passion for technology. These cards are responsive and will adapt to your screen size!
+Here are some of my proudest creations. These cards use GitHub's dynamic preview images for a clean, consistent, and responsive look.
 
-<p align="center">
-  <a href="https://github.com/sOuL2000s/OMNI-AGENT-ADVANCED">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=sOuL2000s&repo=OMNI-AGENT-ADVANCED&theme=radical" />
-  </a>
-  <a href="https://github.com/sOuL2000s/YouTube_Custom_Player_Couchside_WatchTogether">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=sOuL2000s&repo=YouTube_Custom_Player_Couchside_WatchTogether&theme=radical" />
-  </a>
-  <a href="https://github.com/sOuL2000s/RawCore.AI">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=sOuL2000s&repo=RawCore.AI&theme=radical" />
-  </a>
-  <a href="https://github.com/sOuL2000s/sOuLViSiON">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=sOuL2000s&repo=sOuLViSiON&theme=radical" />
-  </a>
-  <a href="https://github.com/sOuL2000s/Omni-Agent-MyHarnessMyAI">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=sOuL2000s&repo=Omni-Agent-MyHarnessMyAI&theme=radical" />
-  </a>
-  <a href="https://github.com/sOuL2000s/SMALL-AI-v2">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=sOuL2000s&repo=SMALL-AI-v2&theme=radical" />
-  </a>
-  <a href="https://github.com/sOuL2000s/sOuLTEXTit-AI-CANVAS-">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=sOuL2000s&repo=sOuLTEXTit-AI-CANVAS-&theme=radical" />
-  </a>
-  <a href="https://github.com/sOuL2000s/The-Wiki-Game">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=sOuL2000s&repo=The-Wiki-Game&theme=radical" />
-  </a>
-  <a href="https://github.com/sOuL2000s/Creative-Recording-Studio">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=sOuL2000s&repo=Creative-Recording-Studio&theme=radical" />
-  </a>
-  <a href="https://github.com/sOuL2000s/DeepPitch-Football_Tournament_Manager">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=sOuL2000s&repo=DeepPitch-Football_Tournament_Manager&theme=radical" />
-  </a>
-  <a href="https://github.com/sOuL2000s/My-Portfolio-Website-Streamlit">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=sOuL2000s&repo=My-Portfolio-Website-Streamlit&theme=radical" />
-  </a>
-  <a href="https://github.com/sOuL2000s/The-Great-Dictator-TTS-ClientSIDE-">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=sOuL2000s&repo=The-Great-Dictator-TTS-ClientSIDE-&theme=radical" />
-  </a>
-</p>
+<table width="100%">
+  <tr>
+    <td width="33%" align="center">
+      <a href="https://github.com/sOuL2000s/OMNI-AGENT-ADVANCED">
+        <img src="https://opengraph.githubassets.com/1/sOuL2000s/OMNI-AGENT-ADVANCED" width="100%" alt="OMNI-AGENT-ADVANCED" />
+        <br/><b>OMNI-AGENT-ADVANCED</b>
+      </a>
+    </td>
+    <td width="33%" align="center">
+      <a href="https://github.com/sOuL2000s/YouTube_Custom_Player_Couchside_WatchTogether">
+        <img src="https://opengraph.githubassets.com/1/sOuL2000s/YouTube_Custom_Player_Couchside_WatchTogether" width="100%" alt="YouTube Couchside" />
+        <br/><b>YouTube Couchside</b>
+      </a>
+    </td>
+    <td width="33%" align="center">
+      <a href="https://github.com/sOuL2000s/RawCore.AI">
+        <img src="https://opengraph.githubassets.com/1/sOuL2000s/RawCore.AI" width="100%" alt="RawCore.AI" />
+        <br/><b>RawCore.AI</b>
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td width="33%" align="center">
+      <a href="https://github.com/sOuL2000s/sOuLViSiON">
+        <img src="https://opengraph.githubassets.com/1/sOuL2000s/sOuLViSiON" width="100%" alt="sOuLViSiON" />
+        <br/><b>sOuLViSiON</b>
+      </a>
+    </td>
+    <td width="33%" align="center">
+      <a href="https://github.com/sOuL2000s/Omni-Agent-MyHarnessMyAI">
+        <img src="https://opengraph.githubassets.com/1/sOuL2000s/Omni-Agent-MyHarnessMyAI" width="100%" alt="Omni-Agent" />
+        <br/><b>Omni-Agent</b>
+      </a>
+    </td>
+    <td width="33%" align="center">
+      <a href="https://github.com/sOuL2000s/SMALL-AI-v2">
+        <img src="https://opengraph.githubassets.com/1/sOuL2000s/SMALL-AI-v2" width="100%" alt="SMALL-AI-v2" />
+        <br/><b>SMALL-AI-v2</b>
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td width="33%" align="center">
+      <a href="https://github.com/sOuL2000s/sOuLTEXTit-AI-CANVAS-">
+        <img src="https://opengraph.githubassets.com/1/sOuL2000s/sOuLTEXTit-AI-CANVAS-" width="100%" alt="sOuLTEXTit AI" />
+        <br/><b>sOuLTEXTit AI</b>
+      </a>
+    </td>
+    <td width="33%" align="center">
+      <a href="https://github.com/sOuL2000s/The-Wiki-Game">
+        <img src="https://opengraph.githubassets.com/1/sOuL2000s/The-Wiki-Game" width="100%" alt="The Wiki Game" />
+        <br/><b>The Wiki Game</b>
+      </a>
+    </td>
+    <td width="33%" align="center">
+      <a href="https://github.com/sOuL2000s/Creative-Recording-Studio">
+        <img src="https://opengraph.githubassets.com/1/sOuL2000s/Creative-Recording-Studio" width="100%" alt="Creative Recording Studio" />
+        <br/><b>Creative Recording Studio</b>
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td width="33%" align="center">
+      <a href="https://github.com/sOuL2000s/DeepPitch-Football_Tournament_Manager">
+        <img src="https://opengraph.githubassets.com/1/sOuL2000s/DeepPitch-Football_Tournament_Manager" width="100%" alt="DeepPitch Manager" />
+        <br/><b>DeepPitch Manager</b>
+      </a>
+    </td>
+    <td width="33%" align="center">
+      <a href="https://github.com/sOuL2000s/My-Portfolio-Website-Streamlit">
+        <img src="https://opengraph.githubassets.com/1/sOuL2000s/My-Portfolio-Website-Streamlit" width="100%" alt="Streamlit Portfolio" />
+        <br/><b>Streamlit Portfolio</b>
+      </a>
+    </td>
+    <td width="33%" align="center">
+      <a href="https://github.com/sOuL2000s/The-Great-Dictator-TTS-ClientSIDE-">
+        <img src="https://opengraph.githubassets.com/1/sOuL2000s/The-Great-Dictator-TTS-ClientSIDE-" width="100%" alt="The Great Dictator TTS" />
+        <br/><b>The Great Dictator TTS</b>
+      </a>
+    </td>
+  </tr>
+</table>
 
 **👉 [View All My Projects on my Portfolio Website](https://souparna-paul-portfolio.netlify.app/projects.html)**
 
