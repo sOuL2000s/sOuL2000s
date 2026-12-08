@@ -21,7 +21,7 @@ A passionate Tech Enthusiast and Innovator from Madhyamgram, West Bengal, specia
 ### 🌐 Let's Connect:
 Connect with me across the web to see my work, discuss new ideas, or just say hello!
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/souparno-paul-28a75524b/) 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/souparna-paul-28a75524b/) 
 [![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/sOuL2000s) 
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:souparnopaulreborn@gmail.com)
 [![Portfolio](https://img.shields.io/badge/Portfolio-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=%2300C7B7)](https://souparna-paul-portfolio.netlify.app/)
@@ -35,67 +35,81 @@ Here are some of my proudest creations that demonstrate my skills and passion fo
 <table width="100%">
   <tr align="center">
     <td width="33%">
-      <img src="https://souparna-paul-portfolio.netlify.app/study-buddy-ai.png" alt="Study Buddy AI" width="100%" />
-      <h4>Study Buddy AI - Intelligent Learning Companion</h4>
-      <p>AI-powered learning app with voice chat, multi-theming, and contextual text analysis for any topic.</p>
-      <a href="https://github.com/sOuL2000s/Study-Buddy-AI.git" target="_blank">
+      <h4>OMNI-AGENT-ADVANCED</h4>
+      <a href="https://github.com/sOuL2000s/OMNI-AGENT-ADVANCED.git" target="_blank">
         <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white">
-      </a>
-      <a href="https://study-buddy-ai-studyhelper.netlify.app/" target="_blank">
-        <img src="https://img.shields.io/badge/Live_Demo-FF4B4B?style=for-the-badge&logo=netlify&logoColor=white">
       </a>
     </td>
     <td width="33%">
-      <img src="https://souparna-paul-portfolio.netlify.app/i-prompt-you.png" alt="I Prompt You" width="100%" />
-      <h4>I Prompt You - AI Prompt Engineer</h4>
-      <p>AI-powered tool to craft perfect prompts for other AI models from diverse inputs.</p>
-      <a href="https://github.com/sOuL2000s/I-Prompt-You-AI-Prompt-Engineer.git" target="_blank">
+      <h4>YouTube Custom Player Couchside</h4>
+      <a href="https://github.com/sOuL2000s/YouTube_Custom_Player_Couchside_WatchTogether.git" target="_blank">
         <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white">
-      </a>
-      <a href="https://i-prompt-you-ai-prompt-engineer.netlify.app/" target="_blank">
-        <img src="https://img.shields.io/badge/Live_Demo-FF4B4B?style=for-the-badge&logo=netlify&logoColor=white">
       </a>
     </td>
     <td width="33%">
-      <img src="https://souparna-paul-portfolio.netlify.app/dream11.PNG" alt="Dream11 AI Predictor" width="100%" />
-      <h4>Dream11 AI Team Predictor</h4>
-      <p>AI fantasy cricket assistant for optimal Dream11 team suggestions using ML.</p>
-      <a href="https://github.com/sOuL2000s/dream11-team-predictor-ai.git" target="_blank">
+      <h4>RawCore.AI</h4>
+      <a href="https://github.com/sOuL2000s/RawCore.AI.git" target="_blank">
         <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white">
-      </a>
-      <a href="https://dream11-ai-team-predictor.netlify.app/" target="_blank">
-        <img src="https://img.shields.io/badge/Live_Demo-FF4B4B?style=for-the-badge&logo=netlify&logoColor=white">
       </a>
     </td>
   </tr>
   <tr align="center">
     <td width="33%">
-      <img src="https://souparna-paul-portfolio.netlify.app/phishing.png" alt="Phishing URL Detection" width="100%" />
-      <h4>Phishing URL Detection Using Machine Learning</h4>
-      <p>ML model to detect malicious phishing URLs. <b>(Awarded Best Paper!)</b></p>
-      <!-- Assuming no public GitHub repo for the award-winning paper for now, can be added later -->
-      <p><i>(Private Repository / Research Paper)</i></p> 
+      <h4>sOuLViSiON</h4>
+      <a href="https://github.com/sOuL2000s/sOuLViSiON.git" target="_blank">
+        <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white">
+      </a>
     </td>
     <td width="33%">
-      <img src="https://souparna-paul-portfolio.netlify.app/probo.PNG" alt="BTC Probo Predictor" width="100%" />
-      <h4>BTC Probo Predictor (Mobile Friendly)</h4>
-      <p>AI Bitcoin price predictor with real-time data & sentiment analysis.</p>
-      <a href="https://github.com/sOuL2000s/html-probo-predictor-website.git" target="_blank">
+      <h4>Omni-Agent-MyHarnessMyAI</h4>
+      <a href="https://github.com/sOuL2000s/Omni-Agent-MyHarnessMyAI.git" target="_blank">
         <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white">
-      </a>
-      <a href="https://probo-crypto-predictor.netlify.app/" target="_blank">
-        <img src="https://img.shields.io/badge/Live_Demo-FF4B4B?style=for-the-badge&logo=netlify&logoColor=white">
       </a>
     </td>
-     <td width="33%">
-      <img src="https://souparna-paul-portfolio.netlify.app/tournament.PNG" alt="Tournament Manager Full-Stack" width="100%" />
-      <h4>Tournament Manager Full-Stack Web Application</h4>
-      <p>Robust full-stack app managing tournaments with automated fixtures and live scores.</p>
-      <a href="https://github.com/sOuL2000s/tournament-manager-FULL-STACK.git" target="_blank">
+    <td width="33%">
+      <h4>SMALL-AI-v2</h4>
+      <a href="https://github.com/sOuL2000s/SMALL-AI-v2.git" target="_blank">
         <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white">
       </a>
-      <a href="https://tournament-manager-website.netlify.app/" target="_blank">
-        <img src="https://img.shields.io/badge/Live_Demo-FF4B4B?style=for-the-badge&logo=netlify&logoColor=white">
+    </td>
+  </tr>
+  <tr align="center">
+    <td width="33%">
+      <h4>sOuLTEXTit-AI-CANVAS</h4>
+      <a href="https://github.com/sOuL2000s/sOuLTEXTit-AI-CANVAS-.git" target="_blank">
+        <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white">
+      </a>
+    </td>
+    <td width="33%">
+      <h4>The Wiki Game</h4>
+      <a href="https://github.com/sOuL2000s/The-Wiki-Game.git" target="_blank">
+        <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white">
+      </a>
+    </td>
+    <td width="33%">
+      <h4>Creative Recording Studio</h4>
+      <a href="https://github.com/sOuL2000s/Creative-Recording-Studio.git" target="_blank">
+        <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white">
+      </a>
+    </td>
+  </tr>
+  <tr align="center">
+    <td width="33%">
+      <h4>DeepPitch Football Manager</h4>
+      <a href="https://github.com/sOuL2000s/DeepPitch-Football_Tournament_Manager.git" target="_blank">
+        <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white">
+      </a>
+    </td>
+    <td width="33%">
+      <h4>My Portfolio Website Streamlit</h4>
+      <a href="https://github.com/sOuL2000s/My-Portfolio-Website-Streamlit.git" target="_blank">
+        <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white">
+      </a>
+    </td>
+    <td width="33%">
+      <h4>The Great Dictator TTS</h4>
+      <a href="https://github.com/sOuL2000s/The-Great-Dictator-TTS-ClientSIDE-.git" target="_blank">
+        <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white">
       </a>
     </td>
   </tr>
